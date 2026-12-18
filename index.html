@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RESETT – Reparatur Elektronik, Platinen, Steuerung Kläranlage, Steuerung MYPV, Ecotherm & Regler</title>
+<meta name="description" content="RESETT repariert Elektronik, Platinen, Steuerungen für Kläranlagen, Regler, Ecotherm/Eurotherm und PV-Überschuss-Steuerungen (my-PV AC-THOR) auf Bauteilebene. Fachkundige Instandsetzung statt Neukauf.">
+<meta name="keywords" content="Reparatur Elektronik, Reparatur Platinen, Reparatur Steuerung Kläranlage, Reparatur Ecotherm, Eurotherm Reparatur, Reparatur Regler, Reparatur myPV, Netzteile reparieren, PV-Überschuss-Steuerung, Schaltnetzteil Reparatur, Leistungselektronik">
+
+<!-- Favicon Integration -->
+<link rel="icon" type="image/svg+xml" href="assets/favicon-resett.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="shortcut icon" href="favicon.ico">
+
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://resett.de/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RESETT">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="RESETT – Reparatur Elektronik, Platinen, Steuerung Kläranlage, Ecotherm & Regler">
+<meta property="og:description" content="RESETT repariert Elektronik, Platinen, Steuerungen für Kläranlagen, Regler, Ecotherm/Eurotherm und PV-Überschuss-Steuerungen (my-PV AC-THOR) auf Bauteilebene. Fachkundige Instandsetzung statt Neukauf.">
+<meta property="og:url" content="https://resett.de/">
+<meta property="og:image" content="https://resett.de/assets/werkstatt.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RESETT – Reparatur Elektronik, Platinen, Steuerung Kläranlage, Ecotherm & Regler">
+<meta name="twitter:description" content="RESETT repariert Elektronik, Platinen, Steuerungen für Kläranlagen, Regler, Ecotherm/Eurotherm und PV-Überschuss-Steuerungen (my-PV AC-THOR) auf Bauteilebene. Fachkundige Instandsetzung statt Neukauf.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  /* Hero-Bereich Layout */
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    align-items: center;
+  }
+  @media (min-width: 992px) {
+    .hero-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .hero-media {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    width: 100%;
+  }
+  .hero-media img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    opacity: 0.6;
+  }
+
+  .section-head,
+  .section-head p {
+    max-width: 100% !important;
+    width: 100% !important;
+    margin-bottom: 0.75rem !important;
+  }
+
+  .services-list-container {
+    margin-top: 1.25rem !important;
+  }
+
+  .services-tree > li {
+    margin-bottom: 1.25rem !important;
+  }
+  .services-tree ul {
+    margin-bottom: 0 !important;
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "RESETT",
+  "description": "Reparatur von Elektronik, Platinen, Steuerungen, Netzteilen, Reglern (Ecotherm/Eurotherm) und PV-Überschuss-Steuerung (my-PV AC-THOR) auf Bauteilebene.",
+  "url": "https://resett.de/",
+  "email": "info@resett.de",
+  "image": "https://resett.de/assets/werkstatt.jpg",
+  "areaServed": "DE",
+  "founder": {
+    "@type": "Person",
+    "name": "Ionut Milea",
+    "jobTitle": "Dipl.-Ing."
+  },
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Steuerungstechnik & Prozessleitelektronik",
+        "description": "Diagnose und Reparatur von Mikrocontroller-Steuerungen und digitalen Steuergeräten."
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Schaltnetzteile & Stromversorgungen",
+        "description": "Instandsetzung von Primär- und Sekundärschaltnetzteilen sowie internen Stromversorgungsmodulen."
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "PWM-Schaltungen & Leistungselektronik",
+        "description": "Reparatur von Pulsweitenmodulations-Ansteuerungen, Leistungsstufen und Treiberstufen."
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Kläranlage Reparatur",
+        "description": "Reparatur von Kläranlagen-Steuerungen und Pumpensteuerungen zahlreicher Hersteller auf Bauteilebene."
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "PV-Überschuss-Steuerung (myPV AC-THOR Reparatur)",
+        "description": "Reparatur von PV-Überschuss-Steuerungen wie myPV AC-THOR und myPV ELWA – Regelelektronik und Leistungsteil."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="bg-canvas" aria-hidden="true"></div>
+<div class="page">
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <img src="assets/logo-light.png" alt="RESETT – Elektronik-Instandsetzung">
+      <span class="brand-tagline">Dipl.-Ing. Ionut Milea</span>
+    </a>
+    <nav class="main-nav" id="main-nav">
+      <a href="index.html" class="active">Start</a>
+      <a href="leistungen.html">Leistungen</a>
+      <a href="ueber-mich.html">Über mich</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="kontakt.html" class="btn btn-outline">Kontakt aufnehmen</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="main-nav">
+        <svg width="20" height="14" viewBox="0 0 20 14" fill="none"><path d="M0 1H20M0 7H20M0 13H20" stroke="currentColor" stroke-width="1.5"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-schematic" aria-hidden="true">
+    <svg viewBox="0 0 1200 520" preserveAspectRatio="xMaxYMid slice">
+      <g stroke="#7dd3fc" stroke-width="1.2" fill="none" opacity="0.28">
+        <path d="M650 60 H900 V140 H1200"/>
+        <path d="M700 220 H820 M860 220 H1200"/>
+        <path d="M650 320 H1000 V400 H1200"/>
+        <path d="M780 460 H1200"/>
+        <path d="M900 140 V320"/>
+      </g>
+      <g opacity="0.32">
+        <circle cx="650" cy="60" r="4" fill="#7dd3fc"/>
+        <circle cx="900" cy="140" r="4" fill="#7dd3fc"/>
+        <circle cx="700" cy="220" r="4" fill="#7dd3fc"/>
+        <circle cx="650" cy="320" r="4" fill="#7dd3fc"/>
+        <circle cx="1000" cy="320" r="4" fill="#7dd3fc"/>
+        <circle cx="780" cy="460" r="4" fill="#7dd3fc"/>
+      </g>
+      <g stroke="#c4b5fd" stroke-width="1.4" fill="none" opacity="0.38">
+        <path d="M810 220 h20 l14 -12 v24 l-14 -12 h20"/>
+        <path d="M844 220 h6"/>
+      </g>
+    </svg>
+  </div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <h1>Elektronik &amp; Platinen instand setzen, statt neu kaufen.</h1>
+        <p class="lead">RESETT repariert elektronische Steuerungen, Platinen, Schaltnetzteile, Regler und Leistungselektronik auf Bauteilebene — fachkundig, direkt und nachhaltig.</p>
+        <div class="hero-actions">
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="assets/werkstatt.jpg" alt="Mess- und Lötarbeitsplatz bei RESETT">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Kompetenzen</h2>
+      <p>Präzise Fehlerdiagnose und professionelle Instandsetzung elektronischer Baugruppen, Platinen und Regler.</p>
+    </div>
+    
+    <div class="services-list-container">
+      <ul class="services-tree">
+        <li>
+          <strong>Steuerungstechnik &amp; Prozessleitelektronik</strong>
+          <ul>
+            <li>Diagnose und Reparatur von Mikrocontroller-Steuerungen und digitalen Steuergeräten für Industrie, Privat und Gewerbe</li>
+            <li>Reparatur Steuerung Kläranlage: Steuerungen für Kleinkläranlagen &amp; Pumpstationen zahlreicher Hersteller</li>
+            <li>Reparatur my-PV &amp; PV-Überschuss-Steuerung: Reparatur von myPV AC-THOR und myPV ELWA</li>
+            <li>Fehleranalyse auf Bauteilebene bei Platinen und Elektronikkomponenten</li>
+            <li>Austausch defekter ICs, Relais &amp; Sensor-Schnittstellen</li>
+            <li>Funktionsprüfung von Ein- und Ausgängen</li>
+          </ul>
+        </li>
+        
+        <li>
+          <strong>Schaltnetzteile &amp; Stromversorgungen</strong>
+          <ul>
+            <li>Instandsetzung von Primär- und Sekundärschaltnetzteilen, Trafos und internen Modul-Stromversorgungen bei Spannungsabfall oder Komplettausfall</li>
+            <li>Behebung von Anlaufproblemen (Start-up Capacitors)</li>
+            <li>Tausch überlasteter Schalttransistoren &amp; Gleichrichter</li>
+            <li>Messung von Welligkeit &amp; Stabilität unter Last</li>
+          </ul>
+        </li>
+        
+        <li>
+          <strong>PWM-Schaltungen, Regler &amp; Leistungselektronik</strong>
+          <ul>
+            <li>Reparatur Regler &amp; Ecotherm / Eurotherm Temperatur- und Druckregler für Industrieanlagen</li>
+            <li>Reparatur von Pulsweitenmodulations-Ansteuerungen (PWM), Leistungsstufen, H-Brücken und Lastreglern</li>
+            <li>Diagnose von MOSFET-/IGBT-Treiberstufen</li>
+            <li>Reparatur gestörter PWM-Signalgenerierung &amp; Regelkreise</li>
+            <li>Instandsetzung thermisch beanspruchter Leistungsteile und Platinen</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="trust-strip">
+  <div class="wrap">
+    <div class="trust-grid">
+      <div class="trust-item">
+        <h4>Reparatur auf Komponenten-Ebene</h4>
+        <p>Statt ganze Baugruppen teuer zu tauschen, werden gezielt defekte Bauteile (Kondensatoren, Treiber, Leistungshalbleiter) identifiziert und ersetzt.</p>
+      </div>
+      <div class="trust-item">
+        <h4>Ein Ansprechpartner</h4>
+        <p>Vom Erstkontakt bis zur Rückgabe der Steuerung persönlich, ohne Hotline oder Warteschleife.</p>
+      </div>
+      <div class="trust-item">
+        <h4>Fundierte Expertise</h4>
+        <p>Ingenieurwissen kombiniert mit praktischer Erfahrung und Leidenschaft für Elektronik sorgt für hohe Reparaturquoten.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <h2>So läuft die Reparatur ab</h2>
+      <p>Sechs Schritte von der ersten Fehlerbeschreibung bis zur laufenden Baugruppe.</p>
+    </div>
+    <div class="process">
+      <div class="process-step">
+        <div class="process-num">1</div>
+        <h4>Fehlerbeschreibung</h4>
+        <p>Kunde beschreibt den Fehler per E-Mail oder Formular.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">2</div>
+        <h4>Fehleranalyse</h4>
+        <p>RESETT prüft die Baugruppe und ermittelt die Ursache.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">3</div>
+        <h4>Angebot</h4>
+        <p>Kostenvoranschlag für die Reparatur.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">4</div>
+        <h4>Freigabe</h4>
+        <p>Kunde gibt die Reparatur frei.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">5</div>
+        <h4>Reparatur &amp; Funktionstest</h4>
+        <p>Instandsetzung, anschließend Funktionsprüfung.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">6</div>
+        <h4>Rückgabe</h4>
+        <p>Rückversand oder Rückgabe der geprüften Komponente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-banner">
+  <div class="wrap">
+    <div>
+      <h2>Elektronik oder Steuerung defekt?</h2>
+      <p>Kurze Beschreibung des Fehlers genügt für eine erste Einschätzung.</p>
+    </div>
+    <a href="kontakt.html" class="btn">Kontakt aufnehmen</a>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand"><img src="assets/logo-light.png" alt="RESETT – Elektronik-Instandsetzung"></div>
+        <p>Dipl.-Ing. Ionut Milea — Reparatur von Steuerungen, Schaltnetzteilen und Leistungselektronik.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Seiten</h4>
+        <a href="index.html">Start</a>
+        <a href="leistungen.html">Leistungen</a>
+        <a href="ueber-mich.html">Über mich</a>
+        <a href="kontakt.html">Kontakt</a>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <a href="mailto:info@resett.de">info@resett.de</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> RESETT — Dipl.-Ing. Ionut Milea</span>
+      <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</div>
+</body>
+</html>
